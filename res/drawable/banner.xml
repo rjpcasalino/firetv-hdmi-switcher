@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#141923"
+        android:pathData="M0,0h320v180h-320z" />
+    <!-- HDMI port trapezoid outline -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M96,52h128c6,0 10,4 10,10v30c0,4 -2,8 -5,10l-14,12c-3,2 -6,4 -10,4h-90c-4,0 -7,-2 -10,-4l-14,-12c-3,-2 -5,-6 -5,-10v-30c0,-6 4,-10 10,-10z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M106,64h108v24l-12,10h-84l-12,-10z" />
+    <path
+        android:fillColor="#60A5FA"
+        android:pathData="M120,73h80v8h-80z" />
+    <!-- 4 port dots -->
+    <path android:fillColor="#94A3B8" android:pathData="M118,136a6,6 0 1,0 12,0a6,6 0 1,0 -12,0" />
+    <path android:fillColor="#94A3B8" android:pathData="M144,136a6,6 0 1,0 12,0a6,6 0 1,0 -12,0" />
+    <path android:fillColor="#94A3B8" android:pathData="M170,136a6,6 0 1,0 12,0a6,6 0 1,0 -12,0" />
+    <path android:fillColor="#22C55E" android:pathData="M196,136a6,6 0 1,0 12,0a6,6 0 1,0 -12,0" />
+</vector>
